@@ -1,0 +1,352 @@
+/* ===== Layout Improvements ===== */
+
+.dashboard-content {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 30px;
+}
+
+/* ===== Subjects Sidebar ===== */
+
+aside {
+  width: 260px;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  position: sticky;
+  top: 90px;
+}
+
+aside h3 {
+  margin-bottom: 16px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* Subject list */
+
+#subject-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+#subject-list li {
+  padding: 12px 16px;
+  margin-bottom: 10px;
+  background: #f8fafc;
+  color: #1f2937;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+#subject-list li:hover {
+  background: #eef2ff;
+}
+
+/* Completed topic */
+#subject-list li.completed {
+  color: #16a34a;
+  background: #ecfdf5;
+  font-weight: 600;
+}
+
+/* ===== Learning Card ===== */
+
+.learning-card {
+  background: #ffffff;
+  padding: 36px;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+}
+
+/* Titles */
+
+#subject-title {
+  font-size: 26px;
+  margin-bottom: 8px;
+}
+
+#subject-desc {
+  color: #475569;
+  line-height: 1.6;
+}
+
+/* ===== Complete Button ===== */
+
+#complete-btn {
+  margin-top: 20px;
+  padding: 12px 24px;
+  border-radius: 999px;
+  border: none;
+  background: #c7d2fe;
+  color: #1e293b;
+  font-weight: 600;
+}
+
+#complete-btn:not(:disabled) {
+  background: #667eea;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+#complete-btn:not(:disabled):hover {
+  background: #5a67d8;
+}
+
+/* ===== Quiz Styling ===== */
+
+.quiz {
+  margin-top: 30px;
+  padding-top: 25px;
+  border-top: 1px solid #e5e7eb;
+}
+
+.quiz h3 {
+  font-size: 20px;
+  margin-bottom: 6px;
+}
+
+.quiz p {
+  margin-bottom: 8px;
+}
+
+.quiz label {
+  display: block;
+  margin-bottom: 6px;
+  cursor: pointer;
+}
+
+/* Quiz button */
+
+.quiz button {
+  margin-top: 16px;
+  padding: 10px 22px;
+  border-radius: 10px;
+  border: none;
+  background: #667eea;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.quiz button:hover {
+  background: #5a67d8;
+}
+
+/* Quiz result */
+
+.quiz .result {
+  margin-top: 12px;
+  font-weight: 600;
+  color: #16a34a;
+}
+
+#quiz {
+  display: none;
+}
+
+#quiz-questions p {
+  margin-top: 16px;
+  font-weight: 600;
+}
+
+#quiz-questions label {
+  display: block;
+  margin-left: 10px;
+  cursor: pointer;
+}
+/* ===============================
+   QUIZ SECTION UI UPGRADE
+================================ */
+
+#quiz {
+  display: none;
+  margin-top: 30px;
+  background: #ffffff;
+  padding: 28px;
+  border-radius: 18px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+  animation: fadeIn 0.4s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Quiz Header */
+#quiz h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+/* Timer Badge */
+#timer {
+  display: inline-block;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  padding: 8px 18px;
+  border-radius: 999px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+/* ===============================
+   QUESTIONS
+================================ */
+
+#quiz-questions > div {
+  background: #f8fafc;
+  padding: 22px;
+  border-radius: 14px;
+  margin-bottom: 22px;
+  border-left: 6px solid #667eea;
+}
+
+/* Question text */
+#quiz-questions p {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 14px;
+  color: #1e293b;
+}
+
+/* ===============================
+   OPTIONS
+================================ */
+
+#quiz-questions label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 14px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  background: white;
+  border: 1px solid #e5e7eb;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+#quiz-questions label:hover {
+  background: #eef2ff;
+  border-color: #667eea;
+  transform: translateX(4px);
+}
+
+#quiz-questions input[type="radio"] {
+  transform: scale(1.3);
+  accent-color: #667eea;
+}
+
+/* ===============================
+   SUBMIT BUTTON
+================================ */
+
+#submit-quiz {
+  margin-top: 20px;
+  padding: 12px 28px;
+  border-radius: 999px;
+  border: none;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+#submit-quiz:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(102,126,234,0.35);
+}
+
+#submit-quiz:disabled {
+  background: #c7d2fe;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+/* ===============================
+   RESULT & STATUS
+================================ */
+
+#quiz-result {
+  margin-top: 18px;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+#status-msg {
+  margin-top: 10px;
+  font-weight: 600;
+}
+
+/* ===============================
+   DARK MODE SUPPORT
+================================ */
+
+body.dark #quiz {
+  background: #1e293b;
+  color: #e5e7eb;
+}
+
+body.dark #quiz-questions > div {
+  background: #020617;
+  border-left-color: #818cf8;
+}
+
+body.dark #quiz-questions label {
+  background: #020617;
+  border-color: #334155;
+}
+
+body.dark #quiz-questions label:hover {
+  background: #1e293b;
+}
+
+body.dark #quiz p {
+  color: #e5e7eb;
+}
+/* Completed topic tick */
+#subject-list li.completed {
+  background: #ecfdf5;
+  color: #16a34a;
+  font-weight: 600;
+  position: relative;
+  padding-right: 40px;
+}
+
+#subject-list li.completed::after {
+  content: "✔";
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 18px;
+  color: #16a34a;
+  font-weight: bold;
+}
+/* Locked topic */
+#subject-list li.locked {
+  background: #f1f5f9;
+  color: #94a3b8;
+  cursor: not-allowed;
+  position: relative;
+  padding-right: 40px;
+}
+
+#subject-list li.locked::after {
+  content: "🔒";
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 18px;
+}
+

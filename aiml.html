@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>AI / ML | Vector</title>
+
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="dsa.css" />
+</head>
+<body>
+
+<header class="dashboard-header">
+  <h1>AI / ML</h1>
+  <button id="dashboard-btn">Back to Dashboard</button>
+</header>
+
+<div class="dashboard-content">
+
+  <section style="margin-bottom: 30px;">
+    <h2>Artificial Intelligence & Machine Learning</h2>
+    <p>Select a topic, attempt the quiz, score 3/3, then complete the topic.</p>
+  </section>
+
+  <section style="display: flex; gap: 40px; align-items: flex-start;">
+
+    <aside>
+      <h3>Subjects</h3>
+      <ul id="subject-list"></ul>
+    </aside>
+
+    <main style="flex: 1;">
+      <div class="learning-card">
+
+        <h2 id="subject-title">Select a subject</h2>
+        <p id="subject-desc">Choose a subject to start.</p>
+
+        <button id="complete-btn" disabled>Mark as Completed</button>
+        <p id="status-msg"></p>
+
+        <hr />
+
+        <div id="quiz">
+          <h3>Quiz</h3>
+          <p id="timer">Time left: 60s</p>
+          <div id="quiz-questions"></div>
+          <button id="submit-quiz">Submit Quiz</button>
+          <p id="quiz-result"></p>
+        </div>
+
+      </div>
+    </main>
+
+  </section>
+</div>
+
+<script src="aiml.js"></script>
+</body>
+</html>

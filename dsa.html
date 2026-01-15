@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>DSA Course | Vector</title>
+
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="dsa.css" />
+</head>
+<body>
+
+<header class="dashboard-header">
+  <h1>DSA Course</h1>
+  <button id="dashboard-btn">Back to Dashboard</button>
+</header>
+
+<div class="dashboard-content">
+
+  <section style="margin-bottom: 30px;">
+    <h2>Data Structures and Algorithms</h2>
+    <p>Select a topic, attempt its quiz, score 3/3, then complete the topic.</p>
+  </section>
+
+  <section style="display: flex; gap: 40px; align-items: flex-start;">
+
+    <!-- SUBJECTS -->
+    <aside>
+      <h3>Subjects</h3>
+      <ul id="subject-list"></ul>
+    </aside>
+
+    <!-- CONTENT -->
+    <main style="flex: 1;">
+      <div class="learning-card">
+
+        <h2 id="subject-title">Select a subject</h2>
+        <p id="subject-desc">Choose a subject to start.</p>
+
+        <button id="complete-btn" disabled>Mark as Completed</button>
+        <p id="status-msg"></p>
+
+        <hr />
+
+        <!-- QUIZ -->
+        <div id="quiz">
+          <h3 id="quiz-title">Quiz</h3>
+          <p id="timer">Time left: 60s</p>
+
+          <!-- QUESTIONS -->
+          <div id="quiz-questions"></div>
+
+          <button id="submit-quiz">Submit Quiz</button>
+          <p id="quiz-result"></p>
+        </div>
+
+      </div>
+    </main>
+
+  </section>
+</div>
+
+<script src="dsa.js"></script>
+</body>
+</html>

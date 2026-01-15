@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Dashboard | Vector</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="dashboard-header">
+    <h1>Vector</h1>
+
+    <div class="header-actions">
+      <button id="toggle-theme">Dark</button>
+      <button id="logout-btn">Logout</button>
+    </div>
+  </header>
+
+  <!-- Dashboard Content -->
+  <main class="dashboard-content">
+    <h2 id="welcome-msg">Welcome</h2>
+    <p>Select a course to start learning</p>
+
+    <div class="course-grid">
+      <div class="course-card" data-course="dsa">
+        <h3>DSA</h3>
+        <p>Master Data Structures & Algorithms</p>
+      </div>
+
+      <div class="course-card" data-course="webdev">
+        <h3>Web Development</h3>
+        <p>HTML, CSS, JavaScript</p>
+      </div>
+
+      <div class="course-card" data-course="aiml">
+        <h3>AI / ML</h3>
+        <p>Artificial Intelligence & Machine Learning</p>
+      </div>
+    </div>
+  </main>
+
+  <script src="dashboard.js"></script>
+</body>
+</html>
